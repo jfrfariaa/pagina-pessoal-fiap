@@ -155,3 +155,16 @@ footer {
 footer p {
     margin: 0;
 }
+.sobre {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.sobre p {
+    width: 70%;
+}
+
+.sobre img {
+    border-radius: 6px;
+    width: 150px;
+}
