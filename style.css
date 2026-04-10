@@ -1,0 +1,157 @@
+body {
+    background-color: #F7FEE7;
+    color: #1A2E05;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+img {
+    margin: 15px;
+    border-radius: 6px;
+}
+
+p {
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* topo */
+.topo {
+    padding: 10px 0 0 0;
+}
+
+.logo-texto {
+    margin-left: 15px;
+    margin-top: 0;
+}
+
+/* menu */
+.menu {
+    background-color: #365313;
+    padding: 12px;
+}
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.menu a {
+    color: white;
+}
+
+.menu a:hover {
+    color: #F43F5E;
+}
+
+/* banner */
+.banner {
+    background-color: #60A5FA;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.banner h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.banner p {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.botao {
+    background-color: white;
+    color: #365313;
+    padding: 8px 14px;
+    border-radius: 6px;
+    margin: 5px;
+    display: inline-block;
+}
+
+.botao:hover {
+    background-color: #F43F5E;
+    color: white;
+}
+
+/* conteúdo central */
+.conteudo {
+    width: 80%;
+    margin: 30px auto;
+}
+
+/* caixas */
+.caixa {
+    background-color: white;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.caixa h2 {
+    color: #365313;
+    border-left: 5px solid #F43F5E;
+    padding-left: 10px;
+    margin-top: 0;
+}
+
+/* habilidades em colunas simples */
+.habilidades-cards {
+    margin-top: 15px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    padding: 15px;
+    width: 30%;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 2%;
+    box-sizing: border-box;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #365313;
+}
+
+.card ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+/* link do github */
+.link-github {
+    color: #60A5FA;
+    font-weight: bold;
+}
+
+.link-github:hover {
+    color: #F43F5E;
+}
+
+/* rodapé */
+footer {
+    background-color: #365313;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+}
