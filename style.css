@@ -168,3 +168,44 @@ footer p {
     border-radius: 6px;
     width: 150px;
 }
+.contato-area {
+    display: flex;
+    gap: 25px;
+}
+
+.formulario {
+    width: 50%;
+}
+
+.info-contato {
+    width: 50%;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 110px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #60A5FA;
+    color: white;
+    border: 0;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
