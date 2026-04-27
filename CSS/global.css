@@ -1,0 +1,109 @@
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+img {
+    margin: 15px;
+    border-radius: var(--radius);
+}
+
+p {
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+}
+
+.conteudo {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.caixa {
+    background-color: white;
+    border-radius: var(--radius);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.caixa h2 {
+    color: var(--cor-primaria);
+    border-left: 5px solid var(--cor-accent);
+    padding-left: 10px;
+    margin-top: 0;
+}
+
+.habilidades-cards {
+    margin-top: 15px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: var(--radius);
+    padding: 15px;
+    width: 30%;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 2%;
+    box-sizing: border-box;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: var(--cor-primaria);
+}
+
+.card ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.link-github {
+    color: var(--cor-secundaria);
+    font-weight: bold;
+}
+
+.link-github:hover {
+    color: var(--cor-accent);
+}
+
+.sobre {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sobre p {
+    width: 70%;
+}
+
+.sobre img {
+    border-radius: var(--radius);
+    width: 150px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .conteudo {
+        width: 95%;
+    }
+
+    .sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre p {
+        width: 100%;
+    }
+
+    .card {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+}

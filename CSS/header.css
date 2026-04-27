@@ -1,0 +1,47 @@
+.topo {
+    padding: 10px 0 0 0;
+}
+
+.logo-texto {
+    margin-left: 15px;
+    margin-top: 0;
+}
+
+.banner {
+    background-color: var(--cor-secundaria);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.banner h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.banner p {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.botao {
+    background-color: white;
+    color: var(--cor-primaria);
+    padding: 8px 14px;
+    border-radius: var(--radius);
+    margin: 5px;
+    display: inline-block;
+}
+
+.botao:hover {
+    background-color: var(--cor-accent);
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .botao {
+        display: block;
+        margin: 10px auto;
+        width: 80%;
+    }
+}
