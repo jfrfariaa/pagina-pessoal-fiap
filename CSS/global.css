@@ -88,11 +88,15 @@ a {
 }
 
 /* Responsividade */
-@media (max-width: 768px) {
+/* Tablet */
+@media (max-width: 1024px) {
     .conteudo {
-        width: 95%;
+        width: 90%;
     }
+}
 
+/* Celular */
+@media (max-width: 768px) {
     .sobre {
         flex-direction: column;
         text-align: center;
@@ -102,8 +106,21 @@ a {
         width: 100%;
     }
 
+    .habilidades-cards {
+        display: block;
+    }
+
     .card {
         width: 100%;
         margin-bottom: 15px;
+    }
+
+    .contato-area {
+        flex-direction: column;
+    }
+
+    .formulario,
+    .info-contato {
+        width: 100%;
     }
 }
