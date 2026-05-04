@@ -1,0 +1,62 @@
+.contato-area {
+    display: flex;
+    gap: 25px;
+}
+
+.formulario {
+    width: 50%;
+}
+
+.info-contato {
+    width: 50%;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    border-radius: var(--radius);
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+textarea {
+    height: 110px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* IMPORTANTE: seletor específico para não afetar outros botões da página */
+.formulario form button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--cor-secundaria);
+    color: white;
+    border: 0;
+    border-radius: var(--radius);
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.formulario form button[type="submit"]:hover {
+    background-color: #3b82f6;
+}
+
+@media (max-width: 768px) {
+    .contato-area {
+        flex-direction: column;
+    }
+
+    .formulario,
+    .info-contato {
+        width: 100%;
+    }
+}
