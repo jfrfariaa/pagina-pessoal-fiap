@@ -8,6 +8,16 @@
     <link rel="stylesheet" href="contato.css">
     <link rel="stylesheet" href="footer.css">
 
+    <style>
+        input.campo-erro, textarea.campo-erro { border-color: #ef4444; background-color: #fff5f5; }
+        .erro-campo { display: block; color: #ef4444; font-size: 12px; margin-top: 4px; min-height: 18px; }
+        #mensagemSucesso { background-color: #22c55e; color: white; border-radius: 6px; padding: 24px 20px; text-align: center; animation: slideDown 0.4s ease; }
+        .sucesso-icone { display: block; font-size: 36px; margin-bottom: 10px; }
+        #mensagemSucesso strong { display: block; font-size: 18px; margin-bottom: 6px; }
+        #mensagemSucesso p { font-size: 14px; opacity: 0.92; margin: 0; }
+        @keyframes slideDown { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+
     
     <style>
         /* VARIAVEIS */
@@ -226,7 +236,7 @@
         <div class="contato-area">
             <div class="formulario">
                 <h3>Envie sua mensagem</h3>
-                <form>
+                <form id="formContato">
                     <label for="nome">Nome *</label>
                     <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
                     <label for="email">E-mail *</label>
