@@ -23,3 +23,7 @@ https://ui-avatars.com/api/?background=365314&color=1A2E05&name=Jefferson
 
 ## 📌 Sobre o projeto
 Este projeto foi desenvolvido como parte das atividades da FIAP, com o objetivo de aprender versionamento com Git e criação de páginas web.
+
+## Link do Site
+
+https://jfrfariaa.github.io/pagina-pessoal-fiap/
